@@ -492,7 +492,7 @@
         actionRow.className = 'pt-1 flex items-center justify-between gap-2';
         const replaceLabel = document.createElement('label');
         replaceLabel.className = 'text-[11px] font-semibold text-rosewarm-600 hover:text-rosewarm-500 underline underline-offset-2 cursor-pointer';
-        replaceLabel.textContent = item.customImageSrc ? '🔄 Зураг солих' : '📷 Өөрийн зураг тавих';
+        
         const fileInput = document.createElement('input');
         fileInput.type = 'file';
         fileInput.accept = 'image/*';
@@ -511,7 +511,7 @@
 
         const zoomBtn = document.createElement('button');
         zoomBtn.type = 'button';
-        zoomBtn.textContent = '🔍 Томруулах';
+       
         zoomBtn.className = 'text-[11px] font-semibold text-[#6f4954] hover:text-rosewarm-600 cursor-pointer';
         zoomBtn.addEventListener('click', () => openMemoryLightbox(list, index));
 
